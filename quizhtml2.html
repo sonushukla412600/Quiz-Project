@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("https://st.depositphotos.com/44162236/56444/v/600/depositphotos_564444228-stock-illustration-neon-icon-quiz-yellow-banner.jpg");
+            height: 900px;
+            width: 1300px;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: hotpink;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 700px;
+            margin: 20px auto;
+            border: 2px solid #333;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.712);
+            border-radius: 8px;
+            color: beige;
+        }
+
+        .question {
+            margin-bottom: 20px;
+        }
+
+        .question-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .options label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: lightgreen;
+            text-align: center;
+        }
+
+        button {
+            display: block;
+            margin: 20px auto 0;
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Ten Questions of HTML</h1>
+
+    <div class="container">
+
+    
+        <div class="question">
+            <div class="question-title">1. What does HTML stand for?</div>
+            <div class="options">
+                <label><input type="radio" name="q1" value="A"> A. Hyper Text Markup Language</label>
+                <label><input type="radio" name="q1" value="B"> B. High Text Machine Language</label>
+                <label><input type="radio" name="q1" value="C"> C. Hyperlink Text Module Language</label>
+                <label><input type="radio" name="q1" value="D"> D. Home Tool Markup Language</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">2. What is the purpose of the &lt;head&gt; tag in HTML?</div>
+            <div class="options">
+                <label><input type="radio" name="q2" value="A"> A. To display content</label>
+                <label><input type="radio" name="q2" value="B"> B. To include metadata and links</label>
+                <label><input type="radio" name="q2" value="C"> C. To show headings</label>
+                <label><input type="radio" name="q2" value="D"> D. To define scripts only</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">3. How do you create a hyperlink in HTML?</div>
+            <div class="options">
+                <label><input type="radio" name="q3" value="A"> A. &lt;a href="url"&gt;Link&lt;/a&gt;</label>
+                <label><input type="radio" name="q3" value="B"> B. &lt;link&gt;url&lt;/link&gt;</label>
+                <label><input type="radio" name="q3" value="C"> C. &lt;hyperlink&gt;url&lt;/hyperlink&gt;</label>
+                <label><input type="radio" name="q3" value="D"> D. &lt;src="url"&gt;</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">4. What tag is used to insert an image in HTML?</div>
+            <div class="options">
+                <label><input type="radio" name="q4" value="A"> A. &lt;image&gt;</label>
+                <label><input type="radio" name="q4" value="B"> B. &lt;img&gt;</label>
+                <label><input type="radio" name="q4" value="C"> C. &lt;pic&gt;</label>
+                <label><input type="radio" name="q4" value="D"> D. &lt;src&gt;</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">5. What is the difference between &lt;div&gt; and &lt;span&gt;?</div>
+            <div class="options">
+                <label><input type="radio" name="q5" value="A"> A. &lt;div&gt; is inline, &lt;span&gt; is block</label>
+                <label><input type="radio" name="q5" value="B"> B. They are exactly the same</label>
+                <label><input type="radio" name="q5" value="C"> C. &lt;div&gt; is block-level, &lt;span&gt; is
+                    inline</label>
+                <label><input type="radio" name="q5" value="D"> D. Both are for images only</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">6. How do you create a numbered list in HTML?</div>
+            <div class="options">
+                <label><input type="radio" name="q6" value="A"> A. &lt;ul&gt;</label>
+                <label><input type="radio" name="q6" value="B"> B. &lt;ol&gt;</label>
+                <label><input type="radio" name="q6" value="C"> C. &lt;list&gt;</label>
+                <label><input type="radio" name="q6" value="D"> D. &lt;nl&gt;</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">7. What is the use of the &lt;form&gt; tag in HTML?</div>
+            <div class="options">
+                <label><input type="radio" name="q7" value="A"> A. To write paragraphs</label>
+                <label><input type="radio" name="q7" value="B"> B. To define form fields for user input</label>
+                <label><input type="radio" name="q7" value="C"> C. To display images</label>
+                <label><input type="radio" name="q7" value="D"> D. To format text</label>
+            </div>
+        </div>
+
+
+        <div class="question">
+            <div class="question-title">8. What is a semantic tag? Give an example.</div>
+            <div class="options">
+                <label><input type="radio" name="q8" value="A"> A. A tag used for styling</label>
+                <label><input type="radio" name="q8" value="B"> B. A tag that describes its meaning (e.g.,
+                    &lt;article&gt;)</label>
+                <label><input type="radio" name="q8" value="C"> C. A tag that does nothing</label>
+                <label><input type="radio" name="q8" value="D"> D. A tag used only in JavaScript</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">9. What is the purpose of the alt attribute in an image tag?</div>
+            <div class="options">
+                <label><input type="radio" name="q9" value="A"> A. To resize the image</label>
+                <label><input type="radio" name="q9" value="B"> B. To set background color</label>
+                <label><input type="radio" name="q9" value="C"> C. To provide alternate text for the image</label>
+                <label><input type="radio" name="q9" value="D"> D. To add a border</label>
+            </div>
+        </div>
+
+        
+        <div class="question">
+            <div class="question-title">10. What is the difference between HTML and CSS?</div>
+            <div class="options">
+                <label><input type="radio" name="q10" value="A"> A. HTML is for styling, CSS is for structure</label>
+                <label><input type="radio" name="q10" value="B"> B. HTML and CSS are the same</label>
+                <label><input type="radio" name="q10" value="C"> C. HTML creates structure, CSS styles it</label>
+                <label><input type="radio" name="q10" value="D"> D. HTML is a programming language</label>
+            </div>
+        </div>
+
+        <button onclick="checkAnswers()"
+            style="background-color: rgba(0, 255, 255, 0.696); color: blue;">Submit</button>
+        <div id="result"></div>
+    </div>
+
+    <script>
+
+        function checkAnswers() {
+            const correctAnswers = {
+                q1: 'A',
+                q2: 'B',
+                q3: 'A',
+                q4: 'B',
+                q5: 'C',
+                q6: 'B',
+                q7: 'B',
+                q8: 'B',
+                q9: 'C',
+                q10: 'C'
+            };
+
+            let score = 0;
+            let wrongQuestions = [];
+
+            for (let q in correctAnswers) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (selected) {
+                    if (selected.value === correctAnswers[q]) {
+                        score++;
+                    } else {
+                        wrongQuestions.push(q);
+                    }
+                } else {
+                    wrongQuestions.push(q); 
+                }
+            }
+
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = `Your correct is <strong>${score} out of 10</strong>.<br>`;
+
+            if (wrongQuestions.length > 0) {
+                resultDiv.innerHTML += `You got the following questions wrong: <strong>${wrongQuestions.join(', ').toUpperCase()}</strong>`;
+            } else {
+                resultDiv.innerHTML += `Perfect! All answers are correct.`;
+            }
+        }
+
+
+    </script>
+</body>
+
+</html>
